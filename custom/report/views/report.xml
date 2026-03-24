@@ -1,0 +1,15 @@
+<odoo>
+    
+
+    <!-- menu-->
+    <menuitem id="report_root" name="Report"/>
+    <menuitem 
+         id="report_menu" 
+         name="Reporting"
+         parent="report_root"
+         action="action_reports"
+         
+         
+         />
+  
+</odoo>

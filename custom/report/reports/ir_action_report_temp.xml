@@ -1,0 +1,88 @@
+<odoo>
+     <data>
+        <template id="report_wizard">
+            <t t-call="web.html_container">
+                <!-- <t t-call="web.external_layout"> -->
+                    <div class="page">
+                        <div class="container">
+                        <h2 class="mt-5">
+                                TOTAL DISCOUNT REPORT - PARTY WISE
+                    
+                            </h2>
+                        <p> Comapny Name: Al Amri</p>
+
+                        <p>Branch Name: WHOLESALE MART</p>
+                          <p>Customer Group: CAR SALE2</p>
+<p>Period: 01/03/2026 – 15/03/2026</p>
+<p>Printed Date: 17-03-2026 18:33</p>
+                            <!-- <t t-if="form.get('start_date')">
+                                <t t-out="form['start_date']"/></t>
+                        
+                        <p> End Date :
+                            <t t-if="form.get('end_date')">
+                                <t t-out="form['end_date']"/></t>
+                        </p> -->
+                        <div class="container p-5">
+                        <table class="table table-sm border" align="cenetr">
+                            <thead class="bg-100">
+                                <tr>
+                                    <th>Sl No</th>
+                                    <th>Party Name</th>
+                                    <th>Party Phone</th>
+                                     <th>Sales Amount</th>
+                                    <th>Discount %</th>
+                                    <th>Discount Amount</th>
+                                      <th>Net Sales</th>
+                                    <th>Payment</th>
+                                    <th>Balance</th>
+                                      <th>Salesman</th>
+                                    <th>Approved By</th>
+                                   
+                                </tr>
+                            </thead>
+
+                        
+                            
+                            <!-- <t t-if="form.get('start_date') and form.get('end_date') and form.get('member')" >
+
+                                  <t t-foreach="membs" t-as="m">
+                                    <tr>
+                                       <td>
+                                            <span t-esc="m['member']"></span>
+                                        </td>
+                                        <td>
+                                            <span t-esc="m['plan']"></span>
+                                        </td>
+                                        <td>
+                                            <span t-esc="m['price']"></span>
+                                        </td>
+                                    </tr>
+                                  </t>
+                               
+                            </t>
+                            <t t-else="">
+
+                                 <t t-foreach="memberships" t-as="mem">
+                                    <tr>
+                                        <td>
+                                            <span t-esc="mem['member']"></span>
+                                        </td>
+                                        <td>
+                                            <span t-esc="mem['plan']"></span>
+                                        </td>
+                                        
+                                        <td>
+                                            <span t-esc="mem['price']"></span>
+                                        </td>
+                                    </tr>
+                                </t>
+                               -->
+                                 <!-- </t> -->
+                                  </table>
+                                </div>
+                                   </div></div>
+                                <!-- </t> -->
+                             </t>
+                         </template>
+    </data>
+</odoo>
